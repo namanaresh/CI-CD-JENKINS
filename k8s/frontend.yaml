@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: nama7/frontend:v1.0
+          image: nama7/frontend:${BUILD_NUMBER}
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
